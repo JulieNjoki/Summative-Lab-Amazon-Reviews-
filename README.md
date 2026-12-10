@@ -1,6 +1,6 @@
 # Summative-Lab
 
-#Amazon Reviews (C09_M08.ipynb)
+# Amazon Reviews (C09_M08.ipynb)
 
 ## Purpose
 This notebook analyses Amazon reviews (mostly Nook e-readers and tablets) in two parts: NLP and a neural network.
@@ -21,7 +21,7 @@ This notebook analyses Amazon reviews (mostly Nook e-readers and tablets) in two
 - The ratings are imbalanced (58% are 5-star), so rely on the classification report and confusion matrix more than on accuracy.
 
 
-#S&P 500 (ftsa.ipynb)
+# S&P 500 (ftsa.ipynb)
 
 ## Purpose
 This notebook analyses S&P 500 data to anticipate market conditions and plan investment strategies or budgeting decisions with greater confidence.

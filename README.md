@@ -31,11 +31,11 @@ This notebook analyses S&P 500 data to anticipate market conditions and plan inv
 
 ## Contents
 | Part | What it does |
-|---|---|---|
+|---|---|
 | **1. NLP** | Cleans the text (lowercase, tokenize, remove stopwords, lemmatize) and counts common words and bigrams |
 | **3. Neural network** | Predicts the star rating from the review text, using TF-IDF features and a small dense network. Includes a class-weights experiment |
 
-#Members 
+# Members 
 Darius Mutahi 
 Doreen Wathimu
 John Paul

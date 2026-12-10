@@ -36,8 +36,8 @@ This notebook analyses S&P 500 data to anticipate market conditions and plan inv
 | **3. Neural network** | Predicts the star rating from the review text, using TF-IDF features and a small dense network. Includes a class-weights experiment |
 
 # Members 
-Darius Mutahi 
-Doreen Wathimu
-John Paul
-Grace Njoroge
-Julie Njoroge
+- Darius Mutahi 
+- Doreen Wathimu
+- John Paul
+- Grace Njoroge
+- Julie Njoroge

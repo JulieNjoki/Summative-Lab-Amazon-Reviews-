@@ -11,7 +11,7 @@ This notebook analyses Amazon reviews (mostly Nook e-readers and tablets) in two
 
 ## Contents
 | Part | What it does |
-|---|---|---|
+|---|---|
 | **1. NLP** | Cleans the text (lowercase, tokenize, remove stopwords, lemmatize) and counts common words and bigrams |
 | **3. Neural network** | Predicts the star rating from the review text, using TF-IDF features and a small dense network. Includes a class-weights experiment |
 

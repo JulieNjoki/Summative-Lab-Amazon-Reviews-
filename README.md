@@ -23,6 +23,9 @@ This notebook analyses Amazon reviews (mostly Nook e-readers and tablets) in two
 
 # S&P 500 (ftsa.ipynb)
 
+## Files
+- `ftsa.ipynb`: the analysis notebook
+  
 ## Data Description
 This notebook analyses S&P 500 returns and volatility from 2013 - 2022. The dataset was sourced from Yahoo Finance daily closing prices. The dataset is categorised as follows:
 1. Training set: 2013-2021
@@ -73,19 +76,6 @@ However, the ARMA-EGARCH model, with an RMSE of 1.56%, did not beat the baseline
 1. Use a rolling evaluation test method instead of setting one year as the test set.
 2. Add outside information such as economic data.
 
-
-
-
-
-
-## Files
-- `ftsa.ipynb`: the analysis notebook
-
-## Contents
-| Part | What it does |
-|---|---|
-| **1. NLP** | Cleans the text (lowercase, tokenize, remove stopwords, lemmatize) and counts common words and bigrams |
-| **3. Neural network** | Predicts the star rating from the review text, using TF-IDF features and a small dense network. Includes a class-weights experiment |
 
 # Members 
 - Darius Mutahi 
